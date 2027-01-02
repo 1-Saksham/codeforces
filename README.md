@@ -1,3 +1,3 @@
 # codeforces
 Solutions to CP problems
-Doint CP-31 from TLE Eliminators.
+Doing CP-31 from TLE Eliminators.
